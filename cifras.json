@@ -1,0 +1,9 @@
+{
+  "costo_dijkstra_min": 4.08288,
+  "costo_bellman_ford_min": 3.0831799999999996,
+  "error_dijkstra_min": 0.9997000000000007,
+  "rondas_relajacion": 34,
+  "relajaciones_exitosas": 8477,
+  "costo_calle_negativa_min": -1.0,
+  "cruces": 2168
+}
